@@ -276,6 +276,11 @@ hash = "dedd63a029e779fa904ae374de5dea1d655bb5527701fe262f8bea2a0c1d0d3d"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "0cd79c1824d616052f8a5d7d32388e13174ed37ddfa25d084ddcaea6fce1d995"
+metafile = true
+
+[[files]]
 file = "mods/minetraps.pw.toml"
 hash = "22e9a4d74e2f7530de829ee23d0bb5eee61f51575754d8804fd5ffa6206a87e4"
 metafile = true
