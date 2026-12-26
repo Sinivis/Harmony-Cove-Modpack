@@ -1,13 +1,13 @@
 name = "Fixed Anvil Repair Cost"
-filename = "fixedanvilrepaircost-1.20.1-3.6.jar"
+filename = "fixedanvilrepaircost-1.20.1-4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "64f4357f835808b439cb37c7582dc6c82abda414"
+hash = "adabb1db43330be51f5301eb28a18a8a7ba689a1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9034184
+file-id = 10389191
 project-id = 390913

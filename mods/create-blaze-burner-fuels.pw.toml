@@ -1,13 +1,13 @@
 name = "Create: Blaze Burner Fuels"
-filename = "create_blaze_burner_fuels-1.0.2-forge-1.20.1.jar"
+filename = "create_blaze_burner_fuels-1.0.3-forge-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1e5a1d5d95d2a71c95555cab58e6cac15327efff"
+hash = "4b24af219f56912e79da339aba0fca93ab6b2397"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7444035
+file-id = 9886253
 project-id = 1320903

@@ -1,13 +1,13 @@
 name = "Anvil Restoration"
-filename = "anvilrestoration-1.20.1-2.6.jar"
+filename = "anvilrestoration-1.20.1-2.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a40ebe93f8dbf4dfc6a1941e0192385b1baef519"
+hash = "2b759380ec08d34e7aa18958a9a072204b808671"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9035031
+file-id = 10416481
 project-id = 523801
